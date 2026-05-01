@@ -50,7 +50,7 @@ git branch <nama> → bikin branch baru
 git branch -m <nama_baru> → rename branch
 git branch -d <nama> → hapus branch
 git switch <branch> → pindah branch (versi baru)
-git checkout <branch> → pindah branch (versi lama, tapi masih dipake)
+git checkout <branch> → pindah branch (versi lama, t api masih dipake)
 git merge <branch> → gabung branch ke branch sekarang
 git merge --abort → batalin merge (kalau conflict & mau kabur 😅)
 git add .
